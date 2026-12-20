@@ -1,0 +1,18 @@
+# Keyword search (BM25)
+# OpenAI client (for embeddings + final answers)
+# PDF reading and splitting text into chunks
+# Read secret API keys from the .env file
+# Reranker model (improves accuracy by re-scoring top matches)
+# Vector database (meaning-based search)
+# Web server for the backend API
+numpy==2.2.1 #NumPy (Numerical Python)
+faiss-cpu==1.9.0.post1
+fastapi==0.115.6
+langchain-text-splitters==0.3.4
+openai==1.59.6
+pypdf==5.1.0
+python-dotenv==1.0.1
+python-multipart==0.0.20
+rank-bm25==0.2.2
+sentence-transformers==3.3.1F
+uvicorn[standard]==0.34.0

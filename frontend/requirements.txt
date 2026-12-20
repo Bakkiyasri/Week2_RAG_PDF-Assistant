@@ -1,0 +1,5 @@
+# Web UI framework for uploading PDFs and asking questions
+streamlit==1.41.1
+
+# HTTP client used by Streamlit to talk to the FastAPI backend
+requests==2.32.3
