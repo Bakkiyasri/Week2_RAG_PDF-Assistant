@@ -9,7 +9,7 @@ A Dockerized question-answering web app that lets you upload one or more PDF fil
 Think of this app like a **smart research librarian for your PDFs**:
 
 * A normal chatbot answers from its general training memory and can guess or invent details.
-* This app reads **your uploaded PDFs**, chops them into manageable passages, indexes them in two complementary ways, picks the best passages for your question, and asks OpenAI to write an answer **only from those passages** (with page citations).
+* This app reads **your uploaded PDFs**, chops them into manageable passa`ges, indexes them in two complementary ways, picks the best passages for your question, and asks OpenAI to write an answer **only from those passages** (with page citations).
 * Everything runs locally in **Docker containers**, keeping your API keys out of Git and your indexed data safely in a persistent folder.
 
 ---

@@ -14,5 +14,10 @@ pypdf==5.1.0
 python-dotenv==1.0.1
 python-multipart==0.0.20
 rank-bm25==0.2.2
-sentence-transformers==3.3.1F
+sentence-transformers==3.3.1
 uvicorn[standard]==0.34.0
+langchain
+langchain-openai
+langchain-community
+tiktoken
+pymupdf
